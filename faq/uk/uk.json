@@ -728,7 +728,7 @@
                 "v2.7.4 `Preferences/Removed/Background/color`, число типу DWORD, що відповідає кольору у форматі AABBGGRR (AA інвертоване, тобто FF - повністю прозорий), колір фону для \"видалених\" книг.",
                 "v2.7.4 `Preferences/Removed/Font`, розділ для налаштування шрифту \"видалених\" книг, можна вказати такі ключі:",
                 "`color`, число типу DWORD, що відповідає кольору у форматі AABBGGRR (AA інвертоване, тобто FF - повністю прозорий), колір шрифту.",
-                "`setBold`, `setCapitalization`, `setFamily`, `setFixedPitch`, `setHintingPreference`, `setItalic`, `setKerning`, `setOverline`, `setPixelSize`, `setPointSize`, `setStretch`, `setStrikeOut`, `setStyle`, `setStyleName`, `setStyleStrategy`, `setUnderline`, `setWeight`, `setWordSpacing` - встановлюють відповідні властивості шрифту для віддаленої книги, деталі див. у документації. Типи налаштувань - там само. Булеві значення задаємо рядковим параметром із значенням true або false, для значень-переліків використовуємо їх цілочисельні представлення."
+                "`setBold`, `setCapitalization`, `setFamily`, `setFixedPitch`, `setHintingPreference`, `setItalic`, `setKerning`, `setOverline`, `setPixelSize`, `setPointSize`, `setStretch`, `setStrikeOut`, `setStyle`, `setStyleName`, `setStyleStrategy`, `setUnderline`, `setWeight`, `setWordSpacing` - встановлюють відповідні властивості шрифту для віддаленої книги, деталі див. у <a href='https://doc.qt.io/qt-6/qfont.html#public-functions' target='_blank'>документації</a>. Типи налаштувань - там само. Булеві значення задаємо рядковим параметром із значенням true або false, для значень-переліків використовуємо їх цілочисельні представлення."
             ],
             "x": [
                 {
