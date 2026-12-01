@@ -206,7 +206,8 @@ f.fb2-875653-879581.7z            	82cdd2c7e5edb3e466bf19786da9f385	    376`256`
 f.fb2-879582-883394.7z            	3916b2eedec4d7855e1d505dd4f6f488	    397`950`326
 f.fb2-883395-887685.7z            	b9f8fbcf85c8158efa9cc4fd91617f61	    466`017`667
 f.fb2-887686-891322.7z            	2ca9061690fc7f2fc9778b5bb1b0cd1e	    388`475`814
-f.fb2-891323-894460.7z            	2c165fea8a2112a38a3419ad664054f0	    291`272`942
+f.fb2-891323-894460.7z            	81deb6a090202f32a63b396001ff7ef9	    292`207`174
+f.fb2-894461-898215.7z            	8d858c94a7095f6d84a2858436430cd3	    377`098`802
 f.usr-173909-177717.7z            	cfd3583ec576302327b365b8db59741c	        137`749
 f.usr-177718-183065.7z            	f8d68b80bf2b81b017a383b900488196	        140`476
 f.usr-183654-185837.7z            	3bfd2b0bc17db27172e5a5563bad4a3d	        891`575
@@ -408,7 +409,8 @@ f.usr-875653-879581.7z            	57dc1cd7e55a3cb7c281e9bfdff9438f	    181`714`
 f.usr-879582-883394.7z            	8b275839cd1d070707bf35b8e5f5d1b2	    110`289`187
 f.usr-883395-887685.7z            	288cbd1df9b67dbe19d7e8b9e9806425	     78`446`145
 f.usr-887686-891322.7z            	9d709a0701c3a25b2105906bb2af725a	    103`111`449
-f.usr-891323-894460.7z            	8322144d8d209ec7a3d016850506c424	    131`290`020
+f.usr-891323-894460.7z            	c7204ae785e085cc4917d39996fe62a6	    125`391`700
+f.usr-894461-898215.7z            	d5cd814d562863221223f15e0bef0647	     54`402`757
 fb2-000007-788888_lost.7z         	b47f47544801f875af41d13d6d3384c7	        951`418
 fb2-000024-030559.7z              	49752ff0556e1e911316e33aae9b3054	    524`223`057
 fb2-000065-572310_lost.7z         	f2deea7f8f56c571d2d2e4c734780bdd	     12`209`277
@@ -637,8 +639,9 @@ fb2-816158-817671.7z              	10dd35491462a2b934e84470175288b4	     29`234`
 fb2-817672-819363.7z              	4bda76340496a8b0d5fb588acabd7a48	     44`902`623
 fb2-819364-821882.7z              	0883465c0b90bc1e2a9f108a48511a45	     89`522`878
 fb2-821884-824013.7z              	ebea66ae37c05db8b596cebd868ffb32	     96`654`266
-fb2-824014-826219.7z              	b0b92b99c441dbc0ca09ebecb2005b8b	     91`913`042
-fb2.flibusta.lib.rus.ec.7z.inpx   	194b3e505eea9a88d62ab000a253c8c1	     42`300`243
+fb2-824014-826219.7z              	6e7facf9d1e94881f92a6bff644bbe56	     88`666`470
+fb2-826220-828467.7z              	3d7bdd3064978229dac2f61fe4841158	     88`888`539
+fb2.flibusta.lib.rus.ec.7z.inpx   	fb038b72830516f59686d7cbdbd99168	     42`578`528
 usr-083693-192580_lost.7z         	db6e136c63bc6b7a2b5460b8e993a84f	      7`023`866
 usr-137303-139391.7z              	5df4dc30d2ce930e6e9b2c018077924d	        516`730
 usr-139392-142502.7z              	07e8f98eb91cf3794e0f439adc100a5e	        357`583
@@ -815,6 +818,7 @@ usr-804300-806499.7z              	8c69e81eda704a9974a1f883ea5cc661	        759`
 usr-817685-819358.7z              	16d9cc7f9a1fff5f99c57fb998032af4	        356`151
 usr-819565-821883.7z              	067c9df8d3dd1300d3562401b0244ab2	      1`729`268
 usr-821960-824009.7z              	ea8a90b248098d30d837a00de4a17372	        105`832
+usr-826248-828464.7z              	af63a6ecb40393fd816c812a9b01766b	      1`212`115
 covers/d.fb2-009373-367300.zip    	d658106ccd4eba4e099db3ba3e15f07d	        310`337
 covers/d.fb2-172703-173908.zip    	cb43f05f808fe41b26cf67359408cc42	      8`252`697
 covers/d.usr-172703-173908.zip    	688a858fde9707698f195827151a7d33	         11`667
@@ -1021,7 +1025,8 @@ covers/f.fb2-875653-879581.zip    	c0b2c61e83b51d76eff5dfccc70f1ab3	    129`242`
 covers/f.fb2-879582-883394.zip    	e11b2fb1b57de5a3f25c317291143726	    157`291`881
 covers/f.fb2-883395-887685.zip    	9d6c25448379cef4c21bdb233912bb3a	    198`527`543
 covers/f.fb2-887686-891322.zip    	4eadeca4a8fabf7f64b123864f965368	    163`670`254
-covers/f.fb2-891323-894460.zip    	4deae4e711a7c1b7d889e1def80fa7b4	    117`018`314
+covers/f.fb2-891323-894460.zip    	dfd4ea2f2131d75f556aaa3d9b9358c4	    116`431`641
+covers/f.fb2-894461-898215.zip    	5fa38994a5fb61ea51f4ce9657589a54	    158`993`386
 covers/f.usr-173909-177717.zip    	5c008a519a7cd4923d540b211d808ffe	         52`767
 covers/f.usr-183654-185837.zip    	e49bd8f7614a685c1c3a0252f6a64372	         22`873
 covers/f.usr-185838-188548.zip    	fa1248056fef01f3acfec9afda651464	         19`867
@@ -1222,7 +1227,8 @@ covers/f.usr-875653-879581.zip    	0ced95171b6bff7ceabc02d54d0f51a1	     59`007`
 covers/f.usr-879582-883394.zip    	125144f64c17083aa7c0a0988b1b6f5c	     36`619`945
 covers/f.usr-883395-887685.zip    	2d9bf1eb68b8522b5605ed2abe248df4	     19`333`401
 covers/f.usr-887686-891322.zip    	4788706654714e3cadedf6c51141e7de	     27`352`120
-covers/f.usr-891323-894460.zip    	153614d2dd62f637dee16f65ca066ab2	     19`581`254
+covers/f.usr-891323-894460.zip    	7d7c4d6287391157c5fe26f714940e81	     19`512`226
+covers/f.usr-894461-898215.zip    	92dfb3478a6243e95046b192842e84ca	     12`395`092
 covers/fb2-000007-788888_lost.zip 	a3f6992c2f996ba9356eebccc87a917a	        585`257
 covers/fb2-000024-030559.zip      	05d4916bb7eeb73f7f59e9beb5c4b761	     14`513`230
 covers/fb2-000065-572310_lost.zip 	43c1f2c03f0e07d44d74cf15f4c81e3c	        886`239
@@ -1451,7 +1457,8 @@ covers/fb2-816158-817671.zip      	6430949f6c931015790af12a9deb5e36	     15`200`
 covers/fb2-817672-819363.zip      	2ea10d8a96a4b794adaee8f624fcd890	     35`990`943
 covers/fb2-819364-821882.zip      	242089530bd6a3513801bfd9ae03513f	     72`031`809
 covers/fb2-821884-824013.zip      	44cc79be91d702dbda25e0253caf323d	     56`040`157
-covers/fb2-824014-826219.zip      	82233f0d836383a25dcda382076da268	     49`740`070
+covers/fb2-824014-826219.zip      	947981ef98e39723eb24bc2dfd413031	     49`137`901
+covers/fb2-826220-828467.zip      	751c1dee2e7e0d25cd39b89b4f6140cd	     54`749`985
 covers/usr-083693-192580_lost.zip 	b9414e1e22bbf5aeadaa0e5ca0b9965c	        388`196
 covers/usr-158326-161827.zip      	a9c6a10d3405d511c44a9d0b7033b213	         90`365
 covers/usr-161831-166042.zip      	fbc3859104598d87f22190c2e9013bf3	         45`929
@@ -1622,9 +1629,10 @@ covers/usr-801200-802899.zip      	31069bd813b22e69facd15fe53bbfba4	         26`
 covers/usr-804300-806499.zip      	6ba47e97ad6972288893be7bfb747aed	        210`187
 covers/usr-817685-819358.zip      	77d0744c57c8661ba6b54394be3b2b19	        184`374
 covers/usr-821960-824009.zip      	aed30cb974a4dca92758287fcf8bcc1b	         40`848
-etc/annotations.7z                	1db4156a5c1d00365ef83083e1c704e4	    112`064`514
-etc/compilations.7z               	71d5947c3baebe760ead4d5021825d77	        590`842
-etc/contents.7z                   	642ef914d28ef4ae24d2e69078d62254	     11`463`826
+covers/usr-826248-828464.zip      	fdd753c62f2330cee16ac919fee4539e	        349`350
+etc/annotations.7z                	076acde1737f4ccd1eafbadc49ffbf75	    112`103`454
+etc/compilations.7z               	780e54e39e11338387e86bcf5bfdae7c	        594`803
+etc/contents.7z                   	8e5a9876178c2317d5794941f5f42f5f	     11`524`229
 etc/authors/0.7z                  	15b2599247dad2479cf5bd8a383a9cab	         10`020
 etc/authors/1.7z                  	4048505d212a13ab39947a51d69d41e4	         88`400
 etc/authors/10.7z                 	ab9232b5428e9f03242d254969cd6523	        998`909
@@ -1701,7 +1709,8 @@ etc/authors/74.7z                 	0e605de57c7695898622a1d13613db36	        363`
 etc/authors/75.7z                 	8f1a30e62010c08d6c638cf1fdbfea65	        257`446
 etc/authors/76.7z                 	6b1535a1ff29138dcaae2ba42f7097a3	        324`223
 etc/authors/77.7z                 	e4d24c12e3c2b62d64a1d0bfc3ab62c1	        388`219
-etc/authors/78.7z                 	c47b9798b5dd5c85c145a728aa8cdd0d	        309`377
+etc/authors/78.7z                 	4b758b470cf2828e07aa0c73911543a4	        322`470
+etc/authors/79.7z                 	193e85a4700acf58d620501f5f1d403c	         65`984
 etc/authors/8.7z                  	71796d61f1f042b150c112b818d8139c	      1`440`073
 etc/authors/9.7z                  	48ba2968fc09b13d202540fe6b52a65b	      1`711`527
 etc/authors/pictures/0.zip        	3c603336f9c73d78261b83423a72c4c0	        232`245
@@ -1780,7 +1789,8 @@ etc/authors/pictures/74.zip       	9a7a4189c42816c116849e41c1ff2c00	      9`440`
 etc/authors/pictures/75.zip       	f931cfd6727f9626aff5f541be3dbeab	      6`562`352
 etc/authors/pictures/76.zip       	115e7caa3bbd191d8514824c2622c3be	      6`782`273
 etc/authors/pictures/77.zip       	8c7b7310fcf697d5ffe4f11de4b33a9e	     11`323`046
-etc/authors/pictures/78.zip       	391e18c52cb009e459362742c3ddc433	      4`923`027
+etc/authors/pictures/78.zip       	1ec5db9832f5df5315d7e274ae0ddbc6	      5`860`276
+etc/authors/pictures/79.zip       	ae5140c721b47d14c2bee57c46eb8c1d	      2`993`756
 etc/authors/pictures/8.zip        	e24f6a0357ed26c6a9498570191502cb	     23`201`552
 etc/authors/pictures/9.zip        	e21ea8c66cdefeda312976f6a9a47c0e	     26`831`186
 etc/faq/css/click_style.js        	90a17d1a133e32c15a1fd7b2a4885fa8	            258
@@ -1792,7 +1802,7 @@ etc/faq/css/ru.png                	215a6be9ad8c7e2f899b71913b9ce2bd	         19`
 etc/faq/css/style1.css            	18ab6bda606f114c4d9e2b2e04369c18	          6`773
 etc/faq/css/style2.css            	de45cf7c598096ae75a70a09ddf40929	          6`327
 etc/faq/css/uk.png                	b59f42ab5a3c12c606b593803b7acad8	         19`725
-etc/faq/en/index.html             	674b73ffb3482731dead44f64327dce8	         65`454
+etc/faq/en/index.html             	379d564025b0b0bc3a6b40a0c4ac3950	         67`151
 etc/faq/en/img/cleanup/0.jpg      	c7b908645965c7239a9b9d73a31b2f95	         37`147
 etc/faq/en/img/cleanup/1.jpg      	d3e532bd2f564e3d5786e40bd2a52ca0	        169`178
 etc/faq/en/img/cleanup/2.jpg      	dcd9ec424d30bd2fb7edbf63938ab90f	         26`090
@@ -1827,7 +1837,7 @@ etc/faq/en/img/search/0.jpg       	356f0d3ea906c5b274db0688d323b296	         75`
 etc/faq/en/img/search/1.jpg       	09c41b01bbbac5ca208f2c0415e7d6f3	         52`121
 etc/faq/en/img/search/2.jpg       	2e2c04b40084e980eab00008b5aaac5f	         66`688
 etc/faq/img/FLibrary.ico          	a80a244519a802275cf2ba6b85a91f0a	        102`134
-etc/faq/ru/index.html             	5c6747d180fbabbf3f4cc99f1db19e01	         94`768
+etc/faq/ru/index.html             	eb5ec14dbb7bd5c84e95ad59bff70bf3	         97`149
 etc/faq/ru/img/cleanup/0.jpg      	64bf383d385f69d5de078b82dce8956b	         69`159
 etc/faq/ru/img/cleanup/1.jpg      	176a36068065e69fdd037470eaffd1bf	        295`729
 etc/faq/ru/img/cleanup/2.jpg      	6de6b60b0b7deed682b7c5aa9868140b	         24`562
@@ -1861,7 +1871,7 @@ etc/faq/ru/img/http/1.jpg         	3a044ee88f0528412a0343b632bec233	         57`
 etc/faq/ru/img/search/0.jpg       	c26b37d6f3b2cab9f59b0f7938cdc0c0	         56`762
 etc/faq/ru/img/search/1.jpg       	a7abc6e2704749ce505f2b453f076fb2	         54`777
 etc/faq/ru/img/search/2.jpg       	6b1e7ef64c03b102402964225c3dc610	        130`927
-etc/faq/uk/index.html             	36459ad0f20791eeb8713f3f9ae8ca02	         96`390
+etc/faq/uk/index.html             	0ff68c0981edc32eb80a077537319b8a	         98`813
 etc/faq/uk/img/cleanup/0.jpg      	9ba21240dc6a3b61f0b869ae2fa69855	         43`527
 etc/faq/uk/img/cleanup/1.jpg      	b84f8a45e6a2629750e9e77c7ca38a04	        185`056
 etc/faq/uk/img/cleanup/2.jpg      	a7c88402f59328e0e67c6aa11dc78ba2	         46`004
@@ -2128,8 +2138,9 @@ etc/reviews/202607.7z             	092641b7d585b863f7906f13937df4d5	        986`
 etc/reviews/202608.7z             	1c511f83fcb13a7ec3431599e262aed7	      1`024`711
 etc/reviews/202609.7z             	b4353f51875c616e1436640a86c2f5c8	        866`320
 etc/reviews/202610.7z             	820d903061eff0fab80cb94b7e55c1e9	        656`614
-etc/reviews/202611.7z             	04d9f6d5d46a2fb5dce5e136138deab8	            578
-etc/reviews/additional.zip        	b0240be89975f862353bf9340ed93984	      1`477`711
+etc/reviews/202611.7z             	5788b8e7d255100e0caffd06d70e93f2	        695`568
+etc/reviews/202612.7z             	5d436614c003b3536be8ea3dd51f3092	          1`623
+etc/reviews/additional.zip        	4aaedc05b5dfcd78bb9a45d1e201181c	      1`484`064
 images/d.fb2-009373-367300.zip    	47517f16aa86421b08498f5fcd8926fe	        104`367
 images/d.fb2-172703-173908.zip    	7f8375ce2ac68329c299332ae3c719a8	     96`318`975
 images/d.usr-172703-173908.zip    	e9a7776ddaa89cc624b1d44e46e360a6	         42`209
@@ -2336,7 +2347,8 @@ images/f.fb2-875653-879581.zip    	1a907d22417c408ecdc49e0971ce1e73	    632`178`
 images/f.fb2-879582-883394.zip    	0eba3ff24301bc6a11f658fc0c8fc387	    720`523`480
 images/f.fb2-883395-887685.zip    	6be5d951d7b467ce0936d61734651053	  1`271`762`358
 images/f.fb2-887686-891322.zip    	ab9ad59e78112ef4cdcb9e96074194f6	    922`402`055
-images/f.fb2-891323-894460.zip    	a1fc707be0317532e4d9f9c4dc4bf320	    769`180`978
+images/f.fb2-891323-894460.zip    	e4ab62d1b0f9cd38440516ccedd5eaf4	    765`518`335
+images/f.fb2-894461-898215.zip    	0d8d2b585b8c66c7136d5abc55ff8512	    942`624`364
 images/f.usr-173909-177717.zip    	95a69b1ee3fe1556dd34158b42f4db9e	         92`451
 images/f.usr-177718-183065.zip    	f522679e2edb782b2932f3169c20cab8	         12`227
 images/f.usr-183654-185837.zip    	a5069ee5925e2cd2f2528045ddb27d18	        129`233
@@ -2536,7 +2548,8 @@ images/f.usr-875653-879581.zip    	cc0d305789a4c65b2dd0a3f16c2a5907	    274`104`
 images/f.usr-879582-883394.zip    	b7e08367992a641d5dd2cf2281b828fd	    148`936`038
 images/f.usr-883395-887685.zip    	8b96c56416556e28f82b08c5105004e4	     70`380`315
 images/f.usr-887686-891322.zip    	13498e1fd063eceb0f3eae8aa6a1d996	    161`717`313
-images/f.usr-891323-894460.zip    	31ca6c047405c30c724b45c6c9432490	    161`353`753
+images/f.usr-891323-894460.zip    	377a6ddea512ccc34cd9fba2db131080	    157`676`481
+images/f.usr-894461-898215.zip    	75661930580c3e79cda33d9a43240f44	     70`340`872
 images/fb2-000007-788888_lost.zip 	60fa2f1eb3823bb3bfd3c7c231bdf6a3	        519`524
 images/fb2-000024-030559.zip      	85d63ff3d47ae47add98702571b412aa	     13`915`222
 images/fb2-000065-572310_lost.zip 	e95069c8eb11739cdbf87309b26c5813	     45`937`314
@@ -2764,7 +2777,8 @@ images/fb2-816158-817671.zip      	758f8b05e83248a2517ac62834746278	    126`949`
 images/fb2-817672-819363.zip      	92b066e09a8e5c817ad8379856acb42a	    405`259`472
 images/fb2-819364-821882.zip      	7b36e6621b80fcc53045069eb5355e6c	    777`633`144
 images/fb2-821884-824013.zip      	74505e51bc2281675656b30a8a437acd	    696`587`927
-images/fb2-824014-826219.zip      	c9dec4584403b00054825a1e260c63f6	    709`900`692
+images/fb2-824014-826219.zip      	5a5cdbbe379b1979f13f8f31262ad70c	    702`385`163
+images/fb2-826220-828467.zip      	b642ca40744d0b65e411bb9bf4b97565	    603`019`809
 images/usr-083693-192580_lost.zip 	64d08fa40190ede70f1b793a2e7026d3	      1`030`817
 images/usr-158326-161827.zip      	62cda9cc45b588a96a8547fa7aaef71e	        184`312
 images/usr-161831-166042.zip      	ee8d6da4d063810b3d4afc1ce809c332	        241`822
@@ -2935,5 +2949,6 @@ images/usr-795200-796599.zip      	bf0615e406868032690977156e4d04f9	      1`934`
 images/usr-801200-802899.zip      	ba4b3fab1a3a8dfa17286123fd0f53cd	         16`657
 images/usr-804300-806499.zip      	5f3c51ec9468f14e3d97b1e5477d0042	        389`393
 images/usr-817685-819358.zip      	2d97055d57d08243667c136ba5549306	      2`072`273
+images/usr-826248-828464.zip      	2f234cbc44a331556118198508ec0ae2	        453`083
 ----------------------------------	--------------------------------	---------------
-Total (2935 files)                	                                	278`385`713`771
+Total (2950 files)                	                                	280`731`019`089
